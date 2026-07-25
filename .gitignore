@@ -1,0 +1,25 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# FastF1 Cache
+backend/app/cache/
+
+# Node
+frontend/node_modules/
+
+# Vite
+frontend/dist/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
